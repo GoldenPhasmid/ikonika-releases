@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "app": {
-    "version": "0.9.4",
-    "file": "Ikonika-Setup-0.9.4.exe",
-    "url": "https://github.com/GoldenPhasmid/ikonika-releases/releases/download/app-0.9.4/Ikonika-Setup-0.9.4.exe",
-    "bytes": 39894167,
-    "sha256": "397918511824942d6b9aa689f18bda4d767aa176e386c2af1b09ed1d51fc9050",
+    "version": "0.9.5",
+    "file": "Ikonika-Setup-0.9.5.exe",
+    "url": "https://github.com/GoldenPhasmid/ikonika-releases/releases/download/app-0.9.5/Ikonika-Setup-0.9.5.exe",
+    "bytes": 41207894,
+    "sha256": "ae3ead28ff5c189221756e02369b3d82f744dac52cdddb665d276706f735dcdd",
     "silentArguments": ["/VERYSILENT"]
   },
   "packages": [
