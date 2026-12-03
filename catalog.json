@@ -279,6 +279,33 @@
         "de": "de", "en": "en", "es": "es", "fr": "fr",
         "it": "it", "pt": "pt", "ru": "ru", "uk": "uk"
       }
+    },
+    {
+      "id": "wordreference",
+      "name": "WordReference",
+      "url": "https://www.wordreference.com/{target}{native}/{word}",
+      "languages": {
+        "en": "en", "es": "es", "fr": "fr", "de": "de",
+        "it": "it", "pt": "pt", "ru": "ru"
+      }
+    },
+    {
+      "id": "collins",
+      "name": "Collins",
+      "url": "https://www.collinsdictionary.com/dictionary/{target}-{native}/{word}",
+      "languages": {
+        "de": "german", "en": "english", "es": "spanish", "fr": "french",
+        "it": "italian", "pt": "portuguese"
+      }
+    },
+    {
+      "id": "forvo",
+      "name": "Forvo",
+      "url": "https://forvo.com/word/{word}/#{target}",
+      "languages": {
+        "de": "de", "en": "en", "es": "es", "fr": "fr",
+        "it": "it", "pt": "pt", "ru": "ru", "uk": "uk"
+      }
     }
   ],
   "books": {
