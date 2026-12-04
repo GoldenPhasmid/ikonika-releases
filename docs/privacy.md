@@ -4,88 +4,40 @@ title: Ikonika Privacy Policy
 
 # Ikonika Privacy Policy
 
-Last updated: 3 November 2026
+Last updated 4 December 2026
 
-Ikonika is a vocabulary trainer for Android and Windows. This policy explains what data the app
-handles, where that data goes, and how to delete it.
+You can use Ikonika without signing in. The app saves your words, study progress, settings and reading library on your device. Ikonika is ad-free.
 
-Ikonika has no servers of its own. The developer never receives your words, your progress, your
-account details or anything about your device.
+## What syncs with Google Drive
 
-## Data on your device
+If you sign in with Google, Ikonika shows your name and email address. It uses your Google account ID to keep each account’s data separate.
 
-Your words, review progress, settings, reading library and session state are stored on your
-device. Without Google sign-in, this data never leaves the device.
+Your vocabulary, decks, progress and search history sync to a private folder in your Google Drive. So do your book collections, favourites and reading positions for uploaded books. Ikonika can access only its own folder. The data goes directly between your device and Google over an encrypted connection.
 
-## Google sign-in and sync
+You can upload books to that folder from the reader. On Windows, Ikonika automatically uploads books up to 15 MB when you import them while signed in. You can turn this off in **Settings → Reader → Automatically upload imported books**.
 
-Signing in is optional. The app works fully without it.
+Ikonika follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including its Limited Use requirements.
 
-When you sign in with Google, Ikonika requests access to two things:
+## When other services get data
 
-- Your email address and name, to show which account is signed in.
-- Access to a hidden app folder in your Google Drive. Ikonika stores a copy of your words and
-  progress there, plus any books you choose to upload, so that your devices stay in sync. The app
-  cannot see or change any other file in your Drive, and other apps cannot see this folder.
+- **Downloads and updates.** Ikonika uses GitHub to check for updates and download dictionaries, free books and desktop voice and translation files. GitHub receives your IP address and the file requested. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+- **Translation.** Ikonika translates text on your device. On Android, Google ML Kit downloads language models and sends Google information about the app, device and how the feature runs. This can include an installation ID and error codes. [Google’s ML Kit data disclosure](https://developers.google.com/ml-kit/android-data-disclosure)
+- **Read aloud.** On mobile, Ikonika gives the text to your device’s speech service. Some Android voices may send text over the internet to generate audio.
+- **Web lookups.** If you look up a word on an external dictionary site, that site receives the word you searched for. Its privacy policy applies.
+- **Device backups.** Your device may include Ikonika data in its backups, depending on your backup settings. [Android backups](https://support.google.com/android/answer/2819582) · [iCloud backups](https://support.apple.com/en-us/108770)
 
-The data goes straight from your device to Google. It is never sent to the developer or to anyone
-else.
+Ikonika schedules review reminders and saves diagnostic logs on your device.
 
-Ikonika's use of information received from Google APIs adheres to the
-[Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
-including the Limited Use requirements.
+## How to delete your data or stop sync
 
-## Downloads
-
-Dictionaries, voices, free books and update information download from GitHub, a public file host.
-Downloads need no account and send no personal data. Like any website, GitHub sees your device's
-IP address when it serves a file. See the
-[GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
-
-## Sentence translation on Android
-
-On Android, Ikonika translates sentences with Google ML Kit. Translation runs on your device, and
-the text you translate never leaves it. The language models download from Google. ML Kit may also
-send Google device information, app information and usage metrics for the translation feature.
-See the [Google Privacy Policy](https://policies.google.com/privacy).
-
-## Links to other sites
-
-Some buttons open other websites, for example a dictionary site to look up the word you are
-studying. Those sites receive the word from the address they are opened with, and their own
-privacy policies apply.
-
-## Notifications
-
-Review reminders are scheduled on your device. No server sends them, and no data leaves your
-device for them.
-
-## What Ikonika does not do
-
-- No advertising and no ad identifiers.
-- No analytics, tracking or crash reporting.
-- No accounts of its own. Google sign-in is the only account involved.
-- No selling or sharing of your data with anyone.
-
-## Deleting your data
-
-Settings, Data, Delete everything removes your words and progress from the device, and from the
-synced copy in Google Drive at the next sync.
-
-Uninstalling the app removes everything stored on the device.
-
-To remove the synced copy from Google Drive entirely, open Google Drive settings, choose Manage
-apps, find Ikonika, and choose Delete hidden app data. To stop the app's access, remove Ikonika
-from your [Google Account connections](https://myaccount.google.com/connections).
-
-## Children
-
-Ikonika is not directed at children under 13 and does not knowingly collect their data.
-
-## Changes
-
-Changes to this policy are published on this page with a new date at the top.
+- **Clear your learning data.** Go to **Settings → Account** and choose **Delete all learning data**. This clears your saved words and progress. If you’re signed in, the deletion reaches Google Drive and your other devices when they next sync.
+- **Delete a book from Drive.** Open the book’s details and choose the option to remove it from the cloud. Any downloaded copies stay on your devices.
+- **Delete all Ikonika data from Drive.** Open Google Drive in a browser and go to **Settings → Manage apps**. Find Ikonika and choose **Delete hidden app data**. Copies on your devices stay there and can sync again if you stay signed in.
+- **Stop syncing.** Sign out in Ikonika to stop syncing on that device. Your saved data stays on the device and in Drive. To disconnect all devices, remove Ikonika from your [Google Account connections](https://myaccount.google.com/connections).
+- **Remove data from your device.** On mobile, delete the app. If you installed Ikonika using the Windows installer, choose to remove your words, progress and settings when you uninstall. Delete any backups or exported files separately.
 
 ## Contact
 
-Questions about this policy: [okushnirenko.work@gmail.com](mailto:okushnirenko.work@gmail.com)
+If you email Golden Phasmid, we use your email address and what you send to answer your request. For privacy questions or help deleting your data, email [okushnirenko.work@gmail.com](mailto:okushnirenko.work@gmail.com).
+
+Ikonika is intended for learners aged 13 and older. If you believe a child under 13 has shared personal information with us, please get in touch.
