@@ -306,6 +306,14 @@
         "de": "de", "en": "en", "es": "es", "fr": "fr",
         "it": "it", "pt": "pt", "ru": "ru", "uk": "uk"
       }
+    },
+    {
+      "id": "priberam",
+      "name": "Priberam",
+      "url": "https://dicionario.priberam.org/pt-pt/{word}",
+      "languages": {
+        "pt": "pt"
+      }
     }
   ],
   "books": {
