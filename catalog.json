@@ -24,20 +24,6 @@
       "sha256": "a4b7094a6f59d70f95f38bb0ca950205371817c122b044fef2550f7cb122241c"
     },
     {
-      "id": "dictionary-en-schema11",
-      "kind": "dictionary",
-      "target": "en",
-      "natives": ["uk"],
-      "version": 11,
-      "dictionarySchema": 11,
-      "file": "en-dictionary.zip",
-      "unpackTo": ".",
-      "url": "https://github.com/GoldenPhasmid/ikonika-releases/releases/download/dictionary-en-11/en-dictionary.zip",
-      "bytes": 77488306,
-      "unpackedBytes": 196980736,
-      "sha256": "cbc6af83357e1de7fe7415ec0883a1edf5f8f09782f2239dc4dabf734ae70e95"
-    },
-    {
       "id": "dictionary-fr",
       "kind": "dictionary",
       "target": "fr",
@@ -50,20 +36,6 @@
       "bytes": 72528776,
       "unpackedBytes": 176357376,
       "sha256": "a32699c425fa0087f3ebb43d9866a710098eca05c7067cfa0ffecc2988e9896f"
-    },
-    {
-      "id": "dictionary-fr-schema11",
-      "kind": "dictionary",
-      "target": "fr",
-      "natives": ["en"],
-      "version": 17,
-      "dictionarySchema": 11,
-      "file": "fr-dictionary.zip",
-      "unpackTo": ".",
-      "url": "https://github.com/GoldenPhasmid/ikonika-releases/releases/download/dictionary-fr-17/fr-dictionary.zip",
-      "bytes": 70764289,
-      "unpackedBytes": 171286528,
-      "sha256": "4db37a925b95f999c26ff90e90e85ffe75e8ce9558c4f19ee97f6c552bb054bc"
     },
     {
       "id": "dictionary-es",
@@ -80,20 +52,6 @@
       "sha256": "8a319368d42e463ba91b2f5145c4a3bd1313450cfb5f2f0b366bca37dce5420d"
     },
     {
-      "id": "dictionary-es-schema11",
-      "kind": "dictionary",
-      "target": "es",
-      "natives": ["en"],
-      "version": 17,
-      "dictionarySchema": 11,
-      "file": "es-dictionary.zip",
-      "unpackTo": ".",
-      "url": "https://github.com/GoldenPhasmid/ikonika-releases/releases/download/dictionary-es-17/es-dictionary.zip",
-      "bytes": 60589389,
-      "unpackedBytes": 142069760,
-      "sha256": "cfabd9dcd861fafd143fce29f8106f6ec3be1b36becdc76a1f29387f734c7741"
-    },
-    {
       "id": "dictionary-pt",
       "kind": "dictionary",
       "target": "pt",
@@ -106,20 +64,6 @@
       "bytes": 45691433,
       "unpackedBytes": 108515328,
       "sha256": "2fafd5e8bd187d2b2d684aa3e75183b3acf77fa577bb451bee85b59507a118ef"
-    },
-    {
-      "id": "dictionary-pt-schema11",
-      "kind": "dictionary",
-      "target": "pt",
-      "natives": ["en"],
-      "version": 7,
-      "dictionarySchema": 11,
-      "file": "pt-dictionary.zip",
-      "unpackTo": ".",
-      "url": "https://github.com/GoldenPhasmid/ikonika-releases/releases/download/dictionary-pt-7/pt-dictionary.zip",
-      "bytes": 41254841,
-      "unpackedBytes": 96817152,
-      "sha256": "e427fe9a7a3b1a6081035e4a425bf262b94b5b726d28a25bdbb07ece08c5be06"
     },
     {
       "id": "dictionary-it",
@@ -136,20 +80,6 @@
       "sha256": "e82615c79f8c483e86525dc60fe55675862cf725b77b0ca337e130fb12adc696"
     },
     {
-      "id": "dictionary-it-schema11",
-      "kind": "dictionary",
-      "target": "it",
-      "natives": ["en"],
-      "version": 4,
-      "dictionarySchema": 11,
-      "file": "it-dictionary.zip",
-      "unpackTo": ".",
-      "url": "https://github.com/GoldenPhasmid/ikonika-releases/releases/download/dictionary-it-4/it-dictionary.zip",
-      "bytes": 67248878,
-      "unpackedBytes": 173699072,
-      "sha256": "ff724187b9f36a193762bc6b8643f1261c8a12133795c3894b1b7da0ce291838"
-    },
-    {
       "id": "dictionary-de",
       "kind": "dictionary",
       "target": "de",
@@ -162,20 +92,6 @@
       "bytes": 75025193,
       "unpackedBytes": 179449856,
       "sha256": "c4567b3d45bbf512835d4e3e8d69a8caf628bc5a3cdd2e43fa0022980868331f"
-    },
-    {
-      "id": "dictionary-de-schema11",
-      "kind": "dictionary",
-      "target": "de",
-      "natives": ["en"],
-      "version": 3,
-      "dictionarySchema": 11,
-      "file": "de-dictionary.zip",
-      "unpackTo": ".",
-      "url": "https://github.com/GoldenPhasmid/ikonika-releases/releases/download/dictionary-de-3/de-dictionary.zip",
-      "bytes": 74874052,
-      "unpackedBytes": 179126272,
-      "sha256": "dbbc10cbf0f34a08abb2991351a1e9e05f2d4ea46859514019f65d281239603a"
     },
     {
       "id": "supertonic-3",
